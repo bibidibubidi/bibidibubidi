@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/banner.png" alt="Coldrock Banner" width="100%" />
+  <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/banner.png" alt="Coldrock Banner" width="100%" />
 </p>
 
 <p align="center">
@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user==0xMaxLab&theme=radical&hide_border=true" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user==bibidibubidi&theme=radical&hide_border=true" />
 </p> 
 
 ---
@@ -24,7 +24,7 @@
 
 - 💻 Fullstack experience
 - 🧠 University student at TU Wien since 2025/08
-- 🧩 [RJSON](https://github.com/0xMaxLab/rjson-parser) – JSON with multiple inheritances, references and commands
+- 🧩 [RJSON](https://github.com/bibidibubidi/rjson-parser) – JSON with multiple inheritances, references and commands
 - ❄️ Founded a company in 2025/02: [coldrock.games](https://coldrock.games/) [github/coldrock.games](https://github.com/coldrockgames/)
 
 <a href="https://linkedin.com/in/maximilian-schwarz-nerd" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -53,37 +53,37 @@
   <table>
     <tr>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/Minecraft.png" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/Minecraft.png" width="120" /><br>
         <b>Minecraft</b>
       </td>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/Rocket_League.jpg" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/Rocket_League.jpg" width="120" /><br>
         <b>Rocket League</b>
       </td>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/Dying_Light.png" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/Dying_Light.png" width="120" /><br>
         <b>Dying Light</b>
       </td>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/Ark_Survival_Evolved.png" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/Ark_Survival_Evolved.png" width="120" /><br>
         <b>ARK: Survival Evolved</b>
       </td>
     </tr>
     <tr>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/The_Forest.png" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/The_Forest.png" width="120" /><br>
         <b>The Forest</b>
       </td>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/Pokemon_SoulSilver.jpg" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/Pokemon_SoulSilver.jpg" width="120" /><br>
         <b>Pokémon SoulSilver</b>
       </td>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/The_Legend_of_Zelda_Twilight_Princess.jpg" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/The_Legend_of_Zelda_Twilight_Princess.jpg" width="120" /><br>
         <b>The Legend of Zelda: Twilight Princess</b>
       </td>
       <td align="center" width="140">
-        <img src="https://github.com/MaxLab2002/MaxLab2002/blob/main/assets/favorite-games/Super_Mario_Bros.Wii.jpg" width="120" /><br>
+        <img src="https://github.com/bibidibubidi/bibidibubidi/blob/main/assets/favorite-games/Super_Mario_Bros.Wii.jpg" width="120" /><br>
         <b>Super Mario Bros.Wii</b>
       </td>
     </tr>
