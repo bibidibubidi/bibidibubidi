@@ -27,8 +27,6 @@
 - 🧩 [RJSON](https://github.com/bibidibubidi/rjson-parser) – JSON with multiple inheritances, references and commands
 - ❄️ Founded a company in 2025/02: [coldrock.games](https://coldrock.games/) [github/coldrock.games](https://github.com/coldrockgames/)
 
-<a href="https://linkedin.com/in/maximilian-schwarz-nerd" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-
 ---
 
 ### ⚒️ Tech Stack
